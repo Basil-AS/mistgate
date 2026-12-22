@@ -40,7 +40,9 @@ entries=(
   # 53 MiB with the per-device key-down notice (52.03 MiB measured, 31 KiB over 52): its rule, reads and texts are code of
   # the people's tick, which every role that runs Telegram links; each deployed Worker is within its own limit below, and
   # this entry is their sum and ships nowhere.
-  "mistgate-edge:53"
+  # 54 MiB with the snapshots for the subscription mirrors (53.03 MiB measured, 35 KiB over 53): keeping an answer is code of the
+  # public Worker, revoking it of the jobs Worker, each within its own limit below; this entry is their sum and ships nowhere.
+  "mistgate-edge:54"
   # Hot path: subscriptions, the person's page, devices. Measured 24.7 MiB (fleet + access + subs, no auth service).
   # 29 MiB with the reverse relay (28.23 MiB measured with TrustTunnel and own probes also in, 28.03 MiB for the relay alone):
   # the agent contract grew by the bridge messages, and every Worker that builds an agent's desired state or reads its reports
